@@ -1,0 +1,78 @@
+Unit ID,Group,Name,Type,Programme label,Coverage classification,Dashboard path,Suggested owner
+A01,Engineering,Computer Science & Engineering,Academic,BTech · Computer Science & Engineering,Modelled demo unit,index.html#unit/A01,Computer Science & Engineering Lead
+A02,Engineering,CSE – AI & Machine Learning,Academic,BTech · CSE – AI & Machine Learning,Modelled demo unit,index.html#unit/A02,CSE – AI & Machine Learning Lead
+A03,Engineering,CSE – Cybersecurity & Data Science,Academic,BTech · CSE – Cybersecurity & Data Science,Modelled demo unit,index.html#unit/A03,CSE – Cybersecurity & Data Science Lead
+A04,Engineering,Civil Engineering,Academic,BTech · Civil Engineering,Modelled demo unit,index.html#unit/A04,Civil Engineering Lead
+A05,Engineering,Electrical Engineering,Academic,BTech · Electrical Engineering,Modelled demo unit,index.html#unit/A05,Electrical Engineering Lead
+A06,Engineering,Electronics & Communication,Academic,BTech · Electronics & Communication,Modelled demo unit,index.html#unit/A06,Electronics & Communication Lead
+A07,Engineering,Mechanical Engineering,Academic,BTech · Mechanical Engineering,Modelled demo unit,index.html#unit/A07,Mechanical Engineering Lead
+A08,Computational & Applied Sciences,Computer Applications,Academic,BCA / MCA,Modelled demo unit,index.html#unit/A08,Computer Applications Lead
+A09,Computational & Applied Sciences,Mathematics,Academic,Degree · Mathematics,Modelled demo unit,index.html#unit/A09,Mathematics Lead
+A10,Computational & Applied Sciences,Physics,Academic,Degree · Physics,Modelled demo unit,index.html#unit/A10,Physics Lead
+A11,Computational & Applied Sciences,Chemistry,Academic,Degree · Chemistry,Modelled demo unit,index.html#unit/A11,Chemistry Lead
+A12,Computational & Applied Sciences,Cyber Science & Networking,Academic,Degree · Cyber Science & Networking,Modelled demo unit,index.html#unit/A12,Cyber Science & Networking Lead
+A13,Management & Commerce,Management,Academic,BBA / MBA,Modelled demo unit,index.html#unit/A13,Management Lead
+A14,Management & Commerce,Commerce,Academic,BCom,Modelled demo unit,index.html#unit/A14,Commerce Lead
+A15,Management & Commerce,Hospital Management,Academic,Degree · Hospital Management,Modelled demo unit,index.html#unit/A15,Hospital Management Lead
+A16,Biotechnology & Biosciences,Biotechnology,Academic,Degree · Biotechnology,Modelled demo unit,index.html#unit/A16,Biotechnology Lead
+A17,Biotechnology & Biosciences,Microbiology,Academic,Degree · Microbiology,Modelled demo unit,index.html#unit/A17,Microbiology Lead
+A18,Biotechnology & Biosciences,Food & Nutrition,Academic,Degree · Food & Nutrition,Modelled demo unit,index.html#unit/A18,Food & Nutrition Lead
+A19,Health Sciences,Allied Health Sciences,Academic,Degree · Allied Health Sciences,Modelled demo unit,index.html#unit/A19,Allied Health Sciences Lead
+A20,Health Sciences,Nursing,Academic,BSc Nursing,Modelled demo unit,index.html#unit/A20,Nursing Lead
+A21,Health Sciences,Pharmaceutical Technology,Academic,BPharm,Modelled demo unit,index.html#unit/A21,Pharmaceutical Technology Lead
+A22,Health Sciences,Optometry,Academic,Degree · Optometry,Modelled demo unit,index.html#unit/A22,Optometry Lead
+A23,Health Sciences,Physiotherapy,Academic,Degree · Physiotherapy,Modelled demo unit,index.html#unit/A23,Physiotherapy Lead
+A24,Health Sciences,Medical Laboratory Technology,Academic,Degree · Medical Laboratory Technology,Modelled demo unit,index.html#unit/A24,Medical Laboratory Technology Lead
+A25,Humanities & Media,English & Literary Studies,Academic,Degree · English & Literary Studies,Modelled demo unit,index.html#unit/A25,English & Literary Studies Lead
+A26,Humanities & Media,Psychology,Academic,Degree · Psychology,Modelled demo unit,index.html#unit/A26,Psychology Lead
+A27,Humanities & Media,Media Science & Journalism,Academic,Degree · Media Science & Journalism,Modelled demo unit,index.html#unit/A27,Media Science & Journalism Lead
+A28,Humanities & Media,Multimedia,Academic,Degree · Multimedia,Modelled demo unit,index.html#unit/A28,Multimedia Lead
+A29,Law,Law,Academic,LLB,Modelled demo unit,index.html#unit/A29,Law Lead
+A30,Agriculture,Agriculture,Academic,BSc Agriculture,Modelled demo unit,index.html#unit/A30,Agriculture Lead
+O01,Leadership & Governance,Vice-Chancellor,Office,,Modelled demo unit,index.html#unit/O01,Vice-Chancellor Lead
+O02,Leadership & Governance,Registrar,Office,,Modelled demo unit,index.html#unit/O02,Registrar Lead
+O03,Leadership & Governance,Academic Council,Office,,Modelled demo unit,index.html#unit/O03,Academic Council Lead
+O04,Leadership & Governance,Institutional Planning,Office,,Modelled demo unit,index.html#unit/O04,Institutional Planning Lead
+O05,Leadership & Governance,Statutory Committees,Office,,Modelled demo unit,index.html#unit/O05,Statutory Committees Lead
+O06,Admissions & Outreach,Admissions,Office,,Modelled demo unit,index.html#unit/O06,Admissions Lead
+O07,Admissions & Outreach,Counselling & Outreach,Office,,Modelled demo unit,index.html#unit/O07,Counselling & Outreach Lead
+O08,Admissions & Outreach,Marketing,Office,,Modelled demo unit,index.html#unit/O08,Marketing Lead
+O09,Admissions & Outreach,International Relations,Office,,Modelled demo unit,index.html#unit/O09,International Relations Lead
+O10,Academic Services,Controller of Examinations,Office,,Modelled demo unit,index.html#unit/O10,Controller of Examinations Lead
+O11,Academic Services,Timetabling,Office,,Modelled demo unit,index.html#unit/O11,Timetabling Lead
+O12,Academic Services,Student Records,Office,,Modelled demo unit,index.html#unit/O12,Student Records Lead
+O13,Academic Services,Convocation,Office,,Modelled demo unit,index.html#unit/O13,Convocation Lead
+O14,Finance & People,Finance & Accounts,Office,,Modelled demo unit,index.html#unit/O14,Finance & Accounts Lead
+O15,Finance & People,Scholarships,Office,,Modelled demo unit,index.html#unit/O15,Scholarships Lead
+O16,Finance & People,Human Resources,Office,,Modelled demo unit,index.html#unit/O16,Human Resources Lead
+O17,Finance & People,Faculty Development,Office,,Modelled demo unit,index.html#unit/O17,Faculty Development Lead
+O18,Finance & People,Procurement,Office,,Modelled demo unit,index.html#unit/O18,Procurement Lead
+O19,Finance & People,Stores & Assets,Office,,Modelled demo unit,index.html#unit/O19,Stores & Assets Lead
+O20,Research & Quality,Research & Development,Office,,Modelled demo unit,index.html#unit/O20,Research & Development Lead
+O21,Research & Quality,Doctoral Studies,Office,,Modelled demo unit,index.html#unit/O21,Doctoral Studies Lead
+O22,Research & Quality,IQAC,Office,,Modelled demo unit,index.html#unit/O22,IQAC Lead
+O23,Research & Quality,Accreditation & Rankings,Office,,Modelled demo unit,index.html#unit/O23,Accreditation & Rankings Lead
+O24,Research & Quality,Research Ethics,Office,,Modelled demo unit,index.html#unit/O24,Research Ethics Lead
+O25,Careers & Partnerships,Training & Placement,Office,,Modelled demo unit,index.html#unit/O25,Training & Placement Lead
+O26,Careers & Partnerships,Internships,Office,,Modelled demo unit,index.html#unit/O26,Internships Lead
+O27,Careers & Partnerships,Industry Relations,Office,,Modelled demo unit,index.html#unit/O27,Industry Relations Lead
+O28,Careers & Partnerships,Alumni Relations,Office,,Modelled demo unit,index.html#unit/O28,Alumni Relations Lead
+O29,Careers & Partnerships,Incubation,Office,,Modelled demo unit,index.html#unit/O29,Incubation Lead
+O30,Student Support,Student Affairs,Office,,Modelled demo unit,index.html#unit/O30,Student Affairs Lead
+O31,Student Support,Mentoring & Counselling,Office,,Modelled demo unit,index.html#unit/O31,Mentoring & Counselling Lead
+O32,Student Support,Grievance Redressal,Office,,Modelled demo unit,index.html#unit/O32,Grievance Redressal Lead
+O33,Student Support,Anti-Ragging,Office,,Modelled demo unit,index.html#unit/O33,Anti-Ragging Lead
+O34,Student Support,Internal Complaints Committee,Office,,Modelled demo unit,index.html#unit/O34,Internal Complaints Committee Lead
+O35,Student Support,Accessibility & Equal Opportunity,Office,,Modelled demo unit,index.html#unit/O35,Accessibility & Equal Opportunity Lead
+O36,Student Support,Sports & Clubs,Office,,Modelled demo unit,index.html#unit/O36,Sports & Clubs Lead
+O37,Student Support,Social Outreach,Office,,Modelled demo unit,index.html#unit/O37,Social Outreach Lead
+O38,Campus Services,Library,Office,,Modelled demo unit,index.html#unit/O38,Library Lead
+O39,Campus Services,IT & ERP,Office,,Modelled demo unit,index.html#unit/O39,IT & ERP Lead
+O40,Campus Services,Laboratories,Office,,Modelled demo unit,index.html#unit/O40,Laboratories Lead
+O41,Campus Services,Hostel,Office,,Modelled demo unit,index.html#unit/O41,Hostel Lead
+O42,Campus Services,Mess,Office,,Modelled demo unit,index.html#unit/O42,Mess Lead
+O43,Campus Services,Transport,Office,,Modelled demo unit,index.html#unit/O43,Transport Lead
+O44,Campus Services,Security,Office,,Modelled demo unit,index.html#unit/O44,Security Lead
+O45,Campus Services,Facilities & Maintenance,Office,,Modelled demo unit,index.html#unit/O45,Facilities & Maintenance Lead
+O46,Campus Services,Health Centre,Office,,Modelled demo unit,index.html#unit/O46,Health Centre Lead
+O47,Campus Services,Sustainability,Office,,Modelled demo unit,index.html#unit/O47,Sustainability Lead
